@@ -2963,6 +2963,18 @@
           "hero": "drow_ranger",
           "heroLabel": "Drow Ranger",
           "downloads": 12
+        },
+        {
+          "id": "community-4c1d508f-cbef-412a-b00e-8d8dfc0da6f2",
+          "name": "Инвокер личность +скин",
+          "author": "kesoka11",
+          "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/4c1d508f-cbef-412a-b00e-8d8dfc0da6f2.jpg",
+          "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-4c1d508f-cbef-412a-b00e-8d8dfc0da6f2/community-4c1d508f-cbef-412a-b00e-8d8dfc0da6f2.zip",
+          "createdAt": "2026-11-28T23:42:25.182Z",
+          "categoryId": "heroes",
+          "hero": "invoker",
+          "heroLabel": "Invoker",
+          "downloads": 0
         }
       ],
       "heroesByHero": {
