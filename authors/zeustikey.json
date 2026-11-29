@@ -38,6 +38,18 @@
       "hero": null,
       "heroLabel": null,
       "downloads": 0
+    },
+    {
+      "id": "community-6229438b-f400-41b8-8253-8e1ddd95efdc",
+      "name": "White top bar",
+      "author": "zeustikey",
+      "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/6229438b-f400-41b8-8253-8e1ddd95efdc.jpg",
+      "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-6229438b-f400-41b8-8253-8e1ddd95efdc/community-6229438b-f400-41b8-8253-8e1ddd95efdc.zip",
+      "createdAt": "2026-11-27T19:17:04.985Z",
+      "categoryId": "huds",
+      "hero": null,
+      "heroLabel": null,
+      "downloads": 0
     }
   ]
 }
