@@ -8869,6 +8869,18 @@
           "heroLabel": null,
           "slot": null,
           "downloads": 758
+        },
+        {
+          "id": "community-74e0939e-95cf-4361-a0c4-eb079adad9c3",
+          "name": "Barboskiny x Naruto",
+          "author": "3g0th2002",
+          "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/74e0939e-95cf-4361-a0c4-eb079adad9c3.png",
+          "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-74e0939e-95cf-4361-a0c4-eb079adad9c3/community-74e0939e-95cf-4361-a0c4-eb079adad9c3.vpk",
+          "createdAt": "2026-11-27T16:29:54.326Z",
+          "categoryId": "mega-kill",
+          "hero": null,
+          "heroLabel": null,
+          "downloads": 0
         }
       ],
       "creep-deny": [
