@@ -8623,6 +8623,18 @@
           "hero": null,
           "heroLabel": null,
           "slot": null
+        },
+        {
+          "id": "community-e94b0d9d-5425-4f21-b67c-f3282e495a90",
+          "name": "White Teleport",
+          "author": "zeustikey",
+          "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/e94b0d9d-5425-4f21-b67c-f3282e495a90.jpg",
+          "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-e94b0d9d-5425-4f21-b67c-f3282e495a90/community-e94b0d9d-5425-4f21-b67c-f3282e495a90.zip",
+          "createdAt": "2026-11-27T19:15:26.264Z",
+          "categoryId": "item-effects",
+          "hero": null,
+          "heroLabel": null,
+          "downloads": 0
         }
       ],
       "emblems": [
