@@ -74,6 +74,18 @@
       "hero": null,
       "heroLabel": null,
       "downloads": 0
+    },
+    {
+      "id": "community-fc8a10a8-e2e5-48a2-b9e9-24de042b4ce5",
+      "name": "White Match Finding",
+      "author": "zeustikey",
+      "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/fc8a10a8-e2e5-48a2-b9e9-24de042b4ce5.jpg",
+      "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-fc8a10a8-e2e5-48a2-b9e9-24de042b4ce5/community-fc8a10a8-e2e5-48a2-b9e9-24de042b4ce5.zip",
+      "createdAt": "2026-12-01T05:28:19.066Z",
+      "categoryId": "interface",
+      "hero": null,
+      "heroLabel": null,
+      "downloads": 0
     }
   ]
 }
