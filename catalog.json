@@ -5652,6 +5652,18 @@
           "hero": null,
           "heroLabel": null,
           "downloads": 130
+        },
+        {
+          "id": "community-d666d743-3484-41d1-bc19-0fb908cd3b26",
+          "name": "White Radius Texture",
+          "author": "zeustikey",
+          "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/d666d743-3484-41d1-bc19-0fb908cd3b26.jpg",
+          "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-d666d743-3484-41d1-bc19-0fb908cd3b26/community-d666d743-3484-41d1-bc19-0fb908cd3b26.zip",
+          "createdAt": "2026-12-01T05:31:10.109Z",
+          "categoryId": "interface",
+          "hero": null,
+          "heroLabel": null,
+          "downloads": 0
         }
       ],
       "wards": [],
