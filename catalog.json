@@ -5676,6 +5676,18 @@
           "hero": null,
           "heroLabel": null,
           "downloads": 0
+        },
+        {
+          "id": "community-b21643d5-717a-48f8-a19f-d9a1c9fb2cb5",
+          "name": "White Play",
+          "author": "zeustikey",
+          "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/b21643d5-717a-48f8-a19f-d9a1c9fb2cb5.png",
+          "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-b21643d5-717a-48f8-a19f-d9a1c9fb2cb5/community-b21643d5-717a-48f8-a19f-d9a1c9fb2cb5.zip",
+          "createdAt": "2026-12-01T05:27:13.928Z",
+          "categoryId": "interface",
+          "hero": null,
+          "heroLabel": null,
+          "downloads": 0
         }
       ],
       "wards": [],
