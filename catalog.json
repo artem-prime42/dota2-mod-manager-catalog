@@ -9405,6 +9405,18 @@
           "heroLabel": null,
           "slot": null,
           "downloads": 247
+        },
+        {
+          "id": "community-24fbb5d4-3579-45c6-926f-df286ac0fca4",
+          "name": "terrorbalde white spells",
+          "author": "ystl",
+          "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/24fbb5d4-3579-45c6-926f-df286ac0fca4.png",
+          "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-24fbb5d4-3579-45c6-926f-df286ac0fca4/community-24fbb5d4-3579-45c6-926f-df286ac0fca4.vpk",
+          "createdAt": "2026-12-05T15:45:37.087Z",
+          "categoryId": "other",
+          "hero": null,
+          "heroLabel": null,
+          "downloads": 0
         }
       ],
       "sounds": [],
