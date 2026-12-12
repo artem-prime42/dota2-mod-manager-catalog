@@ -1,0 +1,19 @@
+{
+  "id": "skayze",
+  "nick": "skayze",
+  "displayName": "qq14119841",
+  "mods": [
+    {
+      "id": "community-5502b954-3829-4965-8c06-a35572c56a51",
+      "name": "cursed",
+      "author": "skayze",
+      "preview": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/community/5502b954-3829-4965-8c06-a35572c56a51.png",
+      "file": "https://github.com/artem-prime42/dota2-mods/releases/download/community-5502b954-3829-4965-8c06-a35572c56a51/community-5502b954-3829-4965-8c06-a35572c56a51.vpk",
+      "createdAt": "2026-12-12T00:33:02.861Z",
+      "categoryId": "backgrounds",
+      "hero": null,
+      "heroLabel": null,
+      "downloads": 0
+    }
+  ]
+}
