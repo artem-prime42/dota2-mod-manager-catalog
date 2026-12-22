@@ -9,5 +9,16 @@
     "authorId": "d58b15b8-1b49-4588-80f0-627df095b9b1",
     "status": "approved",
     "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
+  },
+  {
+    "id": "8e7feff5-1bcd-4cc1-84e6-ce99f223edc2",
+    "title": "Shizuku",
+    "name": "Shizuku",
+    "description": "",
+    "previewUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/hero-grids/8e7feff5-1bcd-4cc1-84e6-ce99f223edc2.png",
+    "configUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-mods/main/hero-grids/8e7feff5-1bcd-4cc1-84e6-ce99f223edc2/hero_grid_config.json",
+    "authorId": "d58b15b8-1b49-4588-80f0-627df095b9b1",
+    "status": "approved",
+    "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
   }
 ]
