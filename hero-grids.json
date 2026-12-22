@@ -59,5 +59,18 @@
     "is_adult": false,
     "isAdult": false,
     "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
+  },
+  {
+    "id": "9c896fad-6bf0-4779-b838-b712cc72a68e",
+    "title": "8 способов бросить дрочить",
+    "name": "8 способов бросить дрочить",
+    "description": "",
+    "previewUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/hero-grids/9c896fad-6bf0-4779-b838-b712cc72a68e.png",
+    "configUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-mods/main/hero-grids/9c896fad-6bf0-4779-b838-b712cc72a68e/hero_grid_config.json",
+    "authorId": "d58b15b8-1b49-4588-80f0-627df095b9b1",
+    "status": "approved",
+    "is_adult": true,
+    "isAdult": true,
+    "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
   }
 ]
