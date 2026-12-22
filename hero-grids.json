@@ -46,5 +46,18 @@
     "is_adult": false,
     "isAdult": false,
     "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
+  },
+  {
+    "id": "90abbf8b-6ade-4aa6-9008-7c86128bacca",
+    "title": "Lelouch & C.C.",
+    "name": "Lelouch & C.C.",
+    "description": "",
+    "previewUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/hero-grids/90abbf8b-6ade-4aa6-9008-7c86128bacca.png",
+    "configUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-mods/main/hero-grids/90abbf8b-6ade-4aa6-9008-7c86128bacca/hero_grid_config.json",
+    "authorId": "d58b15b8-1b49-4588-80f0-627df095b9b1",
+    "status": "approved",
+    "is_adult": false,
+    "isAdult": false,
+    "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
   }
 ]
