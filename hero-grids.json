@@ -72,5 +72,18 @@
     "is_adult": true,
     "isAdult": true,
     "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
+  },
+  {
+    "id": "96966cf7-809c-4dcc-a180-ce0bbe5882b2",
+    "title": "вовчик",
+    "name": "вовчик",
+    "description": "",
+    "previewUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/images/hero-grids/96966cf7-809c-4dcc-a180-ce0bbe5882b2.png",
+    "configUrl": "https://raw.githubusercontent.com/artem-prime42/dota2-mods/main/hero-grids/96966cf7-809c-4dcc-a180-ce0bbe5882b2/hero_grid_config.json",
+    "authorId": "d58b15b8-1b49-4588-80f0-627df095b9b1",
+    "status": "approved",
+    "is_adult": false,
+    "isAdult": false,
+    "sourceRepo": "artem-prime42/dota2-mod-manager-catalog"
   }
 ]
