@@ -600,7 +600,8 @@
           "hero": "queen_of_pain",
           "heroLabel": "Queen Of Pain",
           "slot": "set",
-          "downloads": 922
+          "downloads": 922,
+          "tags": ["18+"]
         },
         {
           "name": "Terrorblade Unblinking Horror",
@@ -768,7 +769,8 @@
           "hero": "naga_siren",
           "heroLabel": "Naga Siren",
           "slot": "set",
-          "downloads": 78
+          "downloads": 78,
+          "tags": ["18+"]
         },
         {
           "name": "Naga Siren Snickers",
@@ -1033,7 +1035,8 @@
           "hero": "drow_ranger",
           "heroLabel": "Drow Ranger",
           "slot": "set",
-          "downloads": 1342
+          "downloads": 1342,
+          "tags": ["18+"]
         },
         {
           "name": "Disruptor Faceless Rex",
@@ -1276,7 +1279,8 @@
           "hero": "marci",
           "heroLabel": "Marci",
           "slot": "set",
-          "downloads": 1342
+          "downloads": 1342,
+          "tags": ["18+"]
         },
         {
           "name": "Maid Marci",
@@ -2962,7 +2966,8 @@
           "categoryId": "heroes",
           "hero": "drow_ranger",
           "heroLabel": "Drow Ranger",
-          "downloads": 25
+          "downloads": 25,
+          "tags": ["18+"]
         },
         {
           "id": "community-4c1d508f-cbef-412a-b00e-8d8dfc0da6f2",
@@ -3320,7 +3325,8 @@
             "categoryId": "heroes",
             "hero": "queen_of_pain",
             "heroLabel": "Queen Of Pain",
-            "slot": "set"
+            "slot": "set",
+            "tags": ["18+"]
           }
         ],
         "terrorblade": [
@@ -3553,7 +3559,8 @@
             "categoryId": "heroes",
             "hero": "naga_siren",
             "heroLabel": "Naga Siren",
-            "slot": "set"
+            "slot": "set",
+            "tags": ["18+"]
           },
           {
             "name": "Naga Siren Snickers",
@@ -3911,7 +3918,8 @@
             "categoryId": "heroes",
             "hero": "drow_ranger",
             "heroLabel": "Drow Ranger",
-            "slot": "set"
+            "slot": "set",
+            "tags": ["18+"]
           }
         ],
         "dark_willow": [
@@ -4313,7 +4321,8 @@
             "categoryId": "heroes",
             "hero": "marci",
             "heroLabel": "Marci",
-            "slot": "set"
+            "slot": "set",
+            "tags": ["18+"]
           },
           {
             "name": "Maid Marci",

@@ -37,7 +37,8 @@
       "categoryId": "heroes",
       "hero": "drow_ranger",
       "heroLabel": "Drow Ranger",
-      "downloads": 0
+      "downloads": 0,
+      "tags": ["18+"]
     }
   ]
 }
