@@ -408,7 +408,7 @@
           "hero": "abaddon",
           "heroLabel": "Abaddon",
           "slot": "set",
-          "downloads": 624
+          "downloads": 625
         },
         {
           "name": "Abaddon frostmourne",
@@ -432,7 +432,7 @@
           "hero": "io",
           "heroLabel": "Io",
           "slot": "set",
-          "downloads": 952
+          "downloads": 953
         },
         {
           "name": "Galactic IO",
@@ -627,7 +627,7 @@
           "hero": "ember_spirit",
           "heroLabel": "Ember Spirit",
           "slot": "set",
-          "downloads": 252
+          "downloads": 253
         },
         {
           "name": "Doom Jeanne Alter",
@@ -723,7 +723,7 @@
           "hero": "invoker",
           "heroLabel": "Invoker",
           "slot": "set",
-          "downloads": 978
+          "downloads": 979
         },
         {
           "name": "Ice Invoker",
@@ -894,7 +894,7 @@
           "hero": "lion",
           "heroLabel": "Lion",
           "slot": "set",
-          "downloads": 889
+          "downloads": 890
         },
         {
           "name": "Dazzle Graveman",
@@ -906,7 +906,7 @@
           "hero": "dazzle",
           "heroLabel": "Dazzle",
           "slot": "set",
-          "downloads": 137
+          "downloads": 138
         },
         {
           "name": "Green Earth Spirit",
@@ -978,7 +978,7 @@
           "hero": "pugna",
           "heroLabel": "Pugna",
           "slot": "set",
-          "downloads": 367
+          "downloads": 368
         },
         {
           "name": "Anti-Mage Creep",
@@ -1027,7 +1027,7 @@
           "heroLabel": "Anti Mage",
           "slot": "set",
           "video": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/videos/Anti Mage Bloody Reaper.mp4",
-          "downloads": 607
+          "downloads": 608
         },
         {
           "name": "Nude Drow Ranger",
@@ -1090,7 +1090,7 @@
           "hero": "luna",
           "heroLabel": "Luna",
           "slot": "set",
-          "downloads": 1104
+          "downloads": 1105
         },
         {
           "name": "Phantom Lancer Crimson",
@@ -1225,7 +1225,7 @@
           "hero": "night_stalker",
           "heroLabel": "Night Stalker",
           "slot": "set",
-          "downloads": 245
+          "downloads": 246
         },
         {
           "name": "Pangolier Gentleman",
@@ -1273,7 +1273,7 @@
           "hero": "earthshaker",
           "heroLabel": "Earthshaker",
           "slot": "set",
-          "downloads": 1499
+          "downloads": 1501
         },
         {
           "name": "Nude Marci",
@@ -1324,7 +1324,7 @@
           "hero": "monkey_king",
           "heroLabel": "Monkey King",
           "slot": "set",
-          "downloads": 172
+          "downloads": 173
         },
         {
           "name": "Chen Lelouch",
@@ -1396,7 +1396,7 @@
           "hero": "ursa",
           "heroLabel": "Ursa",
           "slot": "set",
-          "downloads": 240
+          "downloads": 241
         },
         {
           "name": "Night Ursa",
@@ -1600,7 +1600,7 @@
           "hero": "timbersaw",
           "heroLabel": "Timbersaw",
           "slot": "set",
-          "downloads": 342
+          "downloads": 343
         },
         {
           "name": "Juggernaut Samurai of Wind",
@@ -1963,7 +1963,7 @@
           "hero": "legion_commander",
           "heroLabel": "Legion Commander",
           "slot": "set",
-          "downloads": 826
+          "downloads": 827
         },
         {
           "name": "Legion Commander Holy Paladin",
@@ -2158,7 +2158,7 @@
           "hero": "storm_spirit",
           "heroLabel": "Storm Spirit",
           "slot": "set",
-          "downloads": 408
+          "downloads": 409
         },
         {
           "name": "Team Spirit Visage",
@@ -2506,7 +2506,7 @@
           "hero": "arc_warden",
           "heroLabel": "Arc Warden",
           "slot": "set",
-          "downloads": 151
+          "downloads": 152
         },
         {
           "name": "Cj Anti Mage",
@@ -2566,7 +2566,7 @@
           "hero": "morphling",
           "heroLabel": "Morphling",
           "slot": "set",
-          "downloads": 54
+          "downloads": 55
         },
         {
           "name": "Morphling White",
@@ -2950,7 +2950,7 @@
           "categoryId": "heroes",
           "hero": "naga_siren",
           "heroLabel": "Naga Siren",
-          "downloads": 56
+          "downloads": 58
         },
         {
           "id": "community-4781c57a-9338-4cb1-8bac-836c6152ee6a",
@@ -5602,7 +5602,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 612
+          "downloads": 613
         }
       ],
       "huds": [
@@ -5628,7 +5628,7 @@
           "categoryId": "huds",
           "hero": null,
           "heroLabel": null,
-          "downloads": 278
+          "downloads": 280
         },
         {
           "id": "community-2d2310c8-2f1d-42b9-9520-d68691ca935c",
@@ -5640,7 +5640,7 @@
           "categoryId": "huds",
           "hero": null,
           "heroLabel": null,
-          "downloads": 394
+          "downloads": 396
         },
         {
           "id": "community-6229438b-f400-41b8-8253-8e1ddd95efdc",
@@ -5678,7 +5678,7 @@
           "categoryId": "creep-deny",
           "hero": null,
           "heroLabel": null,
-          "downloads": 211
+          "downloads": 213
         },
         {
           "id": "community-d666d743-3484-41d1-bc19-0fb908cd3b26",
@@ -5903,7 +5903,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 766
+          "downloads": 767
         },
         {
           "name": "simple Dark Terrain minify",
@@ -6157,7 +6157,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 201
+          "downloads": 202
         },
         {
           "name": "Wave Lite White",
@@ -6205,7 +6205,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 735
+          "downloads": 737
         },
         {
           "id": "community-66e91e57-957f-4eb4-8b5f-2a6b75f69737",
@@ -6231,7 +6231,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 745
+          "downloads": 746
         },
         {
           "name": "Warcraft III Dire",
@@ -6362,7 +6362,7 @@
           "heroLabel": null,
           "slot": null,
           "video": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/videos/Enigma%20Black%20Hole%20Kate%20v1.mp4",
-          "downloads": 635
+          "downloads": 636
         },
         {
           "name": "Axe Rip Your Head",
@@ -6414,7 +6414,7 @@
           "heroLabel": null,
           "slot": null,
           "video": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/videos/Lion%20Taunt.mp4",
-          "downloads": 770
+          "downloads": 771
         },
         {
           "name": "Shadow Shaman Taunt",
@@ -6685,7 +6685,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 211
+          "downloads": 212
         },
         {
           "name": "sematary 3",
@@ -6817,7 +6817,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 757
+          "downloads": 758
         },
         {
           "name": "Nier Automata",
@@ -7132,7 +7132,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1521
+          "downloads": 1522
         },
         {
           "name": "Dark Bounty Rune",
@@ -7204,7 +7204,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 139
+          "downloads": 140
         },
         {
           "name": "Winter Dagon",
@@ -7240,7 +7240,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 642
+          "downloads": 643
         },
         {
           "name": "TI9 Blink Dagger",
@@ -8747,7 +8747,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 345
+          "downloads": 346
         },
         {
           "name": "Aghanims 2021 Emblem",
@@ -8809,7 +8809,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1561
+          "downloads": 1562
         },
         {
           "name": "Greevil Grief Roshan",
@@ -8871,7 +8871,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 2389
+          "downloads": 2391
         },
         {
           "name": "Siega Mega-Kill",
@@ -8895,7 +8895,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 508
+          "downloads": 509
         },
         {
           "name": "Stray228 Mega-Kill",
@@ -9065,7 +9065,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 207
+          "downloads": 208
         },
         {
           "name": "Spectre Deny II",
@@ -9127,7 +9127,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 418
+          "downloads": 419
         },
         {
           "name": "Green Diretide Ranged Attack",
@@ -9151,7 +9151,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 265
+          "downloads": 266
         },
         {
           "name": "Diretide Red Ranged Attack",
@@ -9299,7 +9299,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1869
+          "downloads": 1871
         },
         {
           "name": "Show NetWorth",
@@ -9311,7 +9311,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 2085
+          "downloads": 2086
         },
         {
           "name": "Blue Click",
@@ -9323,7 +9323,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 342
+          "downloads": 343
         },
         {
           "name": "Dummy In Profile",
@@ -9371,7 +9371,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1056
+          "downloads": 1057
         },
         {
           "name": "Tinker Peashooter Turrets",
