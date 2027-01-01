@@ -324,7 +324,7 @@
           "hero": "arc_warden",
           "heroLabel": "Arc Warden",
           "slot": "set",
-          "downloads": 371
+          "downloads": 372
         },
         {
           "name": "Legion Commander Diretide",
@@ -408,7 +408,7 @@
           "hero": "abaddon",
           "heroLabel": "Abaddon",
           "slot": "set",
-          "downloads": 627
+          "downloads": 629
         },
         {
           "name": "Abaddon frostmourne",
@@ -504,7 +504,7 @@
           "hero": "pudge",
           "heroLabel": "Pudge",
           "slot": "set",
-          "downloads": 1018
+          "downloads": 1019
         },
         {
           "name": "Pudge Clown Toy",
@@ -528,7 +528,7 @@
           "hero": "broodmother",
           "heroLabel": "Broodmother",
           "slot": "set",
-          "downloads": 727
+          "downloads": 730
         },
         {
           "name": "SF Broodmother",
@@ -588,7 +588,7 @@
           "hero": "queen_of_pain",
           "heroLabel": "Queen Of Pain",
           "slot": "set",
-          "downloads": 960
+          "downloads": 961
         },
         {
           "name": "Nude Queen of Pain",
@@ -600,7 +600,7 @@
           "hero": "queen_of_pain",
           "heroLabel": "Queen Of Pain",
           "slot": "set",
-          "downloads": 927,
+          "downloads": 928,
           "tags": [
             "18+"
           ]
@@ -687,7 +687,7 @@
           "hero": "invoker",
           "heroLabel": "Invoker",
           "slot": "hands",
-          "downloads": 348
+          "downloads": 349
         },
         {
           "name": "Invoker Patchouli",
@@ -723,7 +723,7 @@
           "hero": "invoker",
           "heroLabel": "Invoker",
           "slot": "set",
-          "downloads": 982
+          "downloads": 983
         },
         {
           "name": "Ice Invoker",
@@ -966,7 +966,7 @@
           "hero": "magnus",
           "heroLabel": "Magnus",
           "slot": "set",
-          "downloads": 219
+          "downloads": 220
         },
         {
           "name": "Pugna Nightwither Revenant",
@@ -1027,7 +1027,7 @@
           "heroLabel": "Anti Mage",
           "slot": "set",
           "video": "https://raw.githubusercontent.com/artem-prime42/dota2-media/main/videos/Anti Mage Bloody Reaper.mp4",
-          "downloads": 610
+          "downloads": 612
         },
         {
           "name": "Nude Drow Ranger",
@@ -1186,7 +1186,7 @@
           "hero": "windranger",
           "heroLabel": "Windranger",
           "slot": "set",
-          "downloads": 2063
+          "downloads": 2064
         },
         {
           "name": "Gyrocopter Kongou",
@@ -1273,7 +1273,7 @@
           "hero": "earthshaker",
           "heroLabel": "Earthshaker",
           "slot": "set",
-          "downloads": 1507
+          "downloads": 1508
         },
         {
           "name": "Nude Marci",
@@ -1636,7 +1636,7 @@
           "hero": "juggernaut",
           "heroLabel": "Juggernaut",
           "slot": "set",
-          "downloads": 1011
+          "downloads": 1012
         },
         {
           "name": "Kez Guts Sword",
@@ -1696,7 +1696,7 @@
           "hero": "kez",
           "heroLabel": "Kez",
           "slot": "set",
-          "downloads": 772
+          "downloads": 774
         },
         {
           "name": "Kez 200",
@@ -1975,7 +1975,7 @@
           "hero": "legion_commander",
           "heroLabel": "Legion Commander",
           "slot": "set",
-          "downloads": 372
+          "downloads": 373
         },
         {
           "name": "Mirana Suigintou",
@@ -2506,7 +2506,7 @@
           "hero": "arc_warden",
           "heroLabel": "Arc Warden",
           "slot": "set",
-          "downloads": 155
+          "downloads": 156
         },
         {
           "name": "Cj Anti Mage",
@@ -2614,7 +2614,7 @@
           "hero": "shadow_fiend",
           "heroLabel": "Shadow Fiend",
           "slot": "set",
-          "downloads": 195
+          "downloads": 196
         },
         {
           "name": "The Nuclear Arc Warden",
@@ -2662,7 +2662,7 @@
           "hero": "anti_mage",
           "heroLabel": "Anti Mage",
           "slot": "set",
-          "downloads": 22
+          "downloads": 23
         },
         {
           "name": "Warcraft 3 Disruptor",
@@ -5616,7 +5616,7 @@
           "categoryId": "huds",
           "hero": null,
           "heroLabel": null,
-          "downloads": 86
+          "downloads": 87
         },
         {
           "id": "community-627423c7-00db-4d14-8c5a-ee3170d1ba7a",
@@ -5640,7 +5640,7 @@
           "categoryId": "huds",
           "hero": null,
           "heroLabel": null,
-          "downloads": 411
+          "downloads": 415
         },
         {
           "id": "community-6229438b-f400-41b8-8253-8e1ddd95efdc",
@@ -5652,7 +5652,7 @@
           "categoryId": "huds",
           "hero": null,
           "heroLabel": null,
-          "downloads": 271
+          "downloads": 274
         }
       ],
       "interface": [
@@ -5781,7 +5781,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 417
+          "downloads": 418
         },
         {
           "name": "Oil River",
@@ -5889,7 +5889,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1915
+          "downloads": 1916
         }
       ],
       "terrains": [
@@ -5915,7 +5915,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1010
+          "downloads": 1011
         },
         {
           "name": "simple Dark Terrain minify v2",
@@ -5927,7 +5927,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 573
+          "downloads": 575
         },
         {
           "name": "DarkPoly",
@@ -6073,7 +6073,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 979
+          "downloads": 980
         },
         {
           "name": "Wave Green Shader",
@@ -6169,7 +6169,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 519
+          "downloads": 520
         },
         {
           "name": "Wave Lite Green",
@@ -6481,7 +6481,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 257
+          "downloads": 261
         },
         {
           "name": "Sea Of Flowers",
@@ -6529,7 +6529,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 566
+          "downloads": 567
         },
         {
           "name": "Liberalio Nikke",
@@ -6553,7 +6553,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 270
+          "downloads": 272
         },
         {
           "name": "Kira and Ryuk",
@@ -6637,7 +6637,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 193
+          "downloads": 194
         },
         {
           "name": "Sora",
@@ -6673,7 +6673,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 181
+          "downloads": 182
         },
         {
           "name": "sematary 2",
@@ -6721,7 +6721,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 147
+          "downloads": 148
         },
         {
           "name": "dota 2 black",
@@ -6733,7 +6733,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 374
+          "downloads": 375
         },
         {
           "name": "BROODskoe",
@@ -6805,7 +6805,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1326
+          "downloads": 1328
         },
         {
           "name": "Moonflower Field",
@@ -7105,7 +7105,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 135
+          "downloads": 136
         },
         {
           "id": "community-5979d0cc-522b-4d60-820f-e8ad4a79befd",
@@ -7216,7 +7216,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 255
+          "downloads": 256
         },
         {
           "name": "Green Dagon",
@@ -8723,7 +8723,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 299
+          "downloads": 300
         },
         {
           "name": "Enigmatic Emblem of the Diretide - Red",
@@ -8871,7 +8871,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 2400
+          "downloads": 2402
         },
         {
           "name": "Siega Mega-Kill",
@@ -8895,7 +8895,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 509
+          "downloads": 510
         },
         {
           "name": "Stray228 Mega-Kill",
@@ -8919,7 +8919,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 791
+          "downloads": 792
         },
         {
           "id": "community-74e0939e-95cf-4361-a0c4-eb079adad9c3",
@@ -9187,7 +9187,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 358
+          "downloads": 359
         }
       ],
       "item-icons": [
@@ -9225,7 +9225,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 507
+          "downloads": 508
         },
         {
           "name": "Purple Icons",
@@ -9237,7 +9237,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 620
+          "downloads": 621
         },
         {
           "name": "White Items",
@@ -9249,7 +9249,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 511
+          "downloads": 512
         },
         {
           "name": "Old Items",
@@ -9287,7 +9287,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1088
+          "downloads": 1089
         },
         {
           "name": "Purple Click",
@@ -9299,7 +9299,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1879
+          "downloads": 1880
         },
         {
           "name": "Show NetWorth",
@@ -9311,7 +9311,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 2099
+          "downloads": 2100
         },
         {
           "name": "Blue Click",
@@ -9347,7 +9347,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 1016
+          "downloads": 1017
         },
         {
           "name": "Profile Graffiti & Phrases",
@@ -9530,7 +9530,7 @@
           "hero": null,
           "heroLabel": null,
           "slot": null,
-          "downloads": 102
+          "downloads": 103
         },
         {
           "name": "Pepepains Cursor",
